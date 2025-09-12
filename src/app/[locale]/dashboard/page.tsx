@@ -51,7 +51,7 @@ interface RecentActivity {
  */
 export default function DashboardPage({ params }: DashboardPageProps) {
   const resolvedParams = React.use(params)
-  const t = useTranslations()
+  // const t = useTranslations() // Unused
   const locale = useLocale()
   const [stats, setStats] = useState<DashboardStats>({
     totalListings: 0,
@@ -116,7 +116,7 @@ export default function DashboardPage({ params }: DashboardPageProps) {
     } finally {
       setIsLoading(false)
     }
-  }, [])
+  }, [locale])
 
   useEffect(() => {
     loadDashboardData()

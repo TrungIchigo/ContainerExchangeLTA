@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, use } from 'react'
+import { useState, use, Suspense } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import Link from 'next/link'
 import { useForm } from 'react-hook-form'
@@ -37,12 +37,9 @@ interface LoginPageProps {
 }
 
 /**
- * Login page component
- * @description Handles user authentication with email and password
- * @param params - Route parameters including locale
+ * Login form component that uses search params
  */
-export default function LoginPage({ params }: LoginPageProps) {
-  const resolvedParams = use(params)
+function LoginForm({ locale }: { locale: string }) {
   const [showPassword, setShowPassword] = useState(false)
   const [isLoading, setIsLoading] = useState(false)
   
@@ -50,7 +47,7 @@ export default function LoginPage({ params }: LoginPageProps) {
   const searchParams = useSearchParams()
   const { signIn } = useAuth()
   
-  const redirectTo = searchParams.get('redirectTo') || `/${resolvedParams.locale}/dashboard`
+  const redirectTo = searchParams.get('redirectTo') || `/${locale}/dashboard`
 
   const form = useForm<LoginFormData>({
     resolver: zodResolver(loginSchema),
@@ -83,7 +80,7 @@ export default function LoginPage({ params }: LoginPageProps) {
       })
       
       router.push(redirectTo)
-    } catch (error) {
+    } catch {
       toast.error('An unexpected error occurred', {
         description: 'Please try again later.',
       })
@@ -172,7 +169,7 @@ export default function LoginPage({ params }: LoginPageProps) {
                 
                 <div className="flex items-center justify-between">
                   <Link
-                    href={`/${resolvedParams.locale}/auth/forgot-password`}
+                    href={`/${locale}/auth/forgot-password`}
                     className="text-sm text-blue-600 hover:text-blue-500 dark:text-blue-400 dark:hover:text-blue-300"
                   >
                     Forgot your password?
@@ -194,7 +191,7 @@ export default function LoginPage({ params }: LoginPageProps) {
               <p className="text-sm text-gray-600 dark:text-gray-400">
                 Don&apos;t have an account?{' '}
                 <Link
-                  href={`/${resolvedParams.locale}/auth/register`}
+                  href={`/${locale}/auth/register`}
                   className="font-medium text-blue-600 hover:text-blue-500 dark:text-blue-400 dark:hover:text-blue-300"
                 >
                   Sign up
@@ -205,5 +202,20 @@ export default function LoginPage({ params }: LoginPageProps) {
         </Card>
       </div>
     </div>
+  )
+}
+
+/**
+ * Login page component
+ * @description Handles user authentication with email and password
+ * @param params - Route parameters including locale
+ */
+export default function LoginPage({ params }: LoginPageProps) {
+  const resolvedParams = use(params)
+  
+  return (
+    <Suspense fallback={<div>Loading...</div>}>
+      <LoginForm locale={resolvedParams.locale} />
+    </Suspense>
   )
 }

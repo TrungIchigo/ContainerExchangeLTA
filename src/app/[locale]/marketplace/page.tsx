@@ -25,12 +25,21 @@ interface MarketplacePageProps {
   }>;
 }
 
+interface ListingFilters {
+  search?: string;
+  type?: string;
+  size?: string;
+  condition?: string;
+  location?: string;
+  sort?: string;
+}
+
 /**
  * Fetches container listings from Supabase database
  * @param filters - Search and filter parameters
  * @returns Array of container listings with seller information
  */
-async function getListings(filters: any) {
+async function getListings(filters: ListingFilters) {
   const supabase = await createClient();
   
   let query = supabase

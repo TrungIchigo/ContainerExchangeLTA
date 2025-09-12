@@ -10,7 +10,7 @@ export default getRequestConfig(async ({ locale }) => {
   const effectiveLocale = locale ?? defaultLocale;
 
   // Nếu locale không hợp lệ => trả về 404 (hoặc có thể redirect về default tùy yêu cầu)
-  if (!locales.includes(effectiveLocale as any)) {
+  if (!locales.includes(effectiveLocale as typeof locales[number])) {
     notFound();
   }
 

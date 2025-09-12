@@ -132,7 +132,7 @@ export default function RegisterPage({ params }: RegisterPageProps) {
       })
       
       router.push(`/${resolvedParams.locale}/dashboard`)
-    } catch (error) {
+    } catch {
       toast.error('An unexpected error occurred', {
         description: 'Please try again later.',
       })

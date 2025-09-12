@@ -4,7 +4,7 @@ import React, { useState, useEffect, useCallback } from 'react'
 import { useRouter } from 'next/navigation'
 import { Container, Plus, Search, Filter } from 'lucide-react'
 
-import { useAuth } from '@/components/providers/AuthProvider'
+// import { useAuth } from '@/components/providers/AuthProvider' // Unused
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
@@ -26,7 +26,7 @@ export default function ListingsPage({ params }: ListingsPageProps) {
   const [isLoading, setIsLoading] = useState(true)
   const [searchQuery, setSearchQuery] = useState('')
   
-  const { user } = useAuth()
+  // const { user } = useAuth() // Unused
   const router = useRouter()
 
   /**

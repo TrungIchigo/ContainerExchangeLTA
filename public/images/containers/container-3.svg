@@ -1,0 +1,53 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Open top container body -->
+  <rect x="50" y="200" width="700" height="300" fill="#dc2626" stroke="#b91c1c" stroke-width="3" rx="8" fill-opacity="0.9"/>
+  
+  <!-- Open top (no roof) -->
+  <rect x="55" y="205" width="690" height="10" fill="none" stroke="#b91c1c" stroke-width="2" stroke-dasharray="10,5"/>
+  
+  <!-- Tarpaulin cover (folded) -->
+  <path d="M 60 210 Q 120 190 180 210 Q 240 190 300 210 Q 360 190 420 210 Q 480 190 540 210 Q 600 190 660 210 Q 720 190 740 210" 
+        stroke="#1f2937" stroke-width="4" fill="none"/>
+  
+  <!-- Container doors -->
+  <rect x="680" y="220" width="60" height="260" fill="#b91c1c" stroke="#991b1b" stroke-width="2" rx="4"/>
+  <line x1="710" y1="230" x2="710" y2="470" stroke="#ef4444" stroke-width="2"/>
+  
+  <!-- Container number -->
+  <text x="400" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#b91c1c">OOLU5555555</text>
+  
+  <!-- Container type label -->
+  <rect x="60" y="210" width="120" height="30" fill="#ffffff" rx="4"/>
+  <text x="120" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">20' OPEN TOP</text>
+  
+  <!-- Side walls with reinforcement -->
+  <g stroke="#991b1b" stroke-width="2" opacity="0.5">
+    <line x1="70" y1="220" x2="70" y2="480"/>
+    <line x1="120" y1="220" x2="120" y2="480"/>
+    <line x1="170" y1="220" x2="170" y2="480"/>
+    <line x1="220" y1="220" x2="220" y2="480"/>
+    <line x1="270" y1="220" x2="270" y2="480"/>
+    <line x1="320" y1="220" x2="320" y2="480"/>
+    <line x1="370" y1="220" x2="370" y2="480"/>
+    <line x1="420" y1="220" x2="420" y2="480"/>
+    <line x1="470" y1="220" x2="470" y2="480"/>
+    <line x1="520" y1="220" x2="520" y2="480"/>
+    <line x1="570" y1="220" x2="570" y2="480"/>
+    <line x1="620" y1="220" x2="620" y2="480"/>
+  </g>
+  
+  <!-- Top rail reinforcement -->
+  <rect x="55" y="200" width="690" height="8" fill="#374151" rx="2"/>
+  
+  <!-- Corner castings -->
+  <rect x="45" y="195" width="15" height="15" fill="#374151" rx="2"/>
+  <rect x="740" y="195" width="15" height="15" fill="#374151" rx="2"/>
+  <rect x="45" y="490" width="15" height="15" fill="#374151" rx="2"/>
+  <rect x="740" y="490" width="15" height="15" fill="#374151" rx="2"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="520" width="800" height="80" fill="#e5e7eb"/>
+  
+  <!-- Shadow -->
+  <ellipse cx="400" cy="540" rx="350" ry="20" fill="#9ca3af" opacity="0.3"/>
+</svg>

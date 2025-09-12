@@ -1,0 +1,41 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Container body -->
+  <rect x="50" y="200" width="700" height="300" fill="#2563eb" stroke="#1e40af" stroke-width="3" rx="8"/>
+  
+  <!-- Container doors -->
+  <rect x="680" y="220" width="60" height="260" fill="#1e40af" stroke="#1e3a8a" stroke-width="2" rx="4"/>
+  <line x1="710" y1="230" x2="710" y2="470" stroke="#3b82f6" stroke-width="2"/>
+  
+  <!-- Container number -->
+  <text x="400" y="180" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#1e40af">TGHU1234567</text>
+  
+  <!-- Container type label -->
+  <rect x="60" y="210" width="120" height="30" fill="#ffffff" rx="4"/>
+  <text x="120" y="230" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1e40af">20' DRY</text>
+  
+  <!-- Corrugated sides -->
+  <g stroke="#1e3a8a" stroke-width="1" opacity="0.3">
+    <line x1="70" y1="220" x2="70" y2="480"/>
+    <line x1="90" y1="220" x2="90" y2="480"/>
+    <line x1="110" y1="220" x2="110" y2="480"/>
+    <line x1="130" y1="220" x2="130" y2="480"/>
+    <line x1="150" y1="220" x2="150" y2="480"/>
+    <line x1="170" y1="220" x2="170" y2="480"/>
+    <line x1="190" y1="220" x2="190" y2="480"/>
+    <line x1="210" y1="220" x2="210" y2="480"/>
+    <line x1="230" y1="220" x2="230" y2="480"/>
+    <line x1="250" y1="220" x2="250" y2="480"/>
+  </g>
+  
+  <!-- Corner castings -->
+  <rect x="45" y="195" width="15" height="15" fill="#374151" rx="2"/>
+  <rect x="740" y="195" width="15" height="15" fill="#374151" rx="2"/>
+  <rect x="45" y="490" width="15" height="15" fill="#374151" rx="2"/>
+  <rect x="740" y="490" width="15" height="15" fill="#374151" rx="2"/>
+  
+  <!-- Ground -->
+  <rect x="0" y="520" width="800" height="80" fill="#e5e7eb"/>
+  
+  <!-- Shadow -->
+  <ellipse cx="400" cy="540" rx="350" ry="20" fill="#9ca3af" opacity="0.3"/>
+</svg>

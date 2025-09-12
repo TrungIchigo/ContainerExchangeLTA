@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
-    "target": "ES2020",
-    "lib": ["dom", "dom.iterable", "es6"],
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
@@ -13,45 +13,15 @@
     "isolatedModules": true,
     "jsx": "preserve",
     "incremental": true,
-    "forceConsistentCasingInFileNames": true,
-    "noUncheckedIndexedAccess": true,
-    "noImplicitReturns": true,
-    "noFallthroughCasesInSwitch": true,
-    "noImplicitOverride": true,
-    "exactOptionalPropertyTypes": false,
-    "baseUrl": ".",
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
     "paths": {
-      "@icontainer/shared-types": ["./packages/shared-types/src"],
-      "@icontainer/config": ["./packages/config/src"],
-      "@icontainer/db": ["./packages/db/src"],
-      "@icontainer/functions": ["./packages/functions/src"]
+      "@/*": ["./src/*"]
     }
   },
-  "files": [],
-  "exclude": [
-    "node_modules",
-    "**/node_modules",
-    "**/dist",
-    "**/.next",
-    "**/out",
-    "**/build",
-    "**/.turbo"
-  ],
-  "references": [
-    {
-      "path": "./apps/web"
-    },
-    {
-      "path": "./packages/shared-types"
-    },
-    {
-      "path": "./packages/config"
-    },
-    {
-      "path": "./packages/db"
-    },
-    {
-      "path": "./packages/functions"
-    }
-  ]
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
 }

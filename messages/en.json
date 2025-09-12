@@ -1,0 +1,244 @@
+{
+  "common": {
+    "search": "Search",
+    "login": "Login",
+    "register": "Register",
+    "contact": "Contact",
+    "about": "About",
+    "services": "Services",
+    "home": "Home",
+    "language": "Language",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view": "View",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "navigation": {
+      "home": "Home",
+      "listings": "Listings",
+      "marketplace": "Marketplace",
+      "services": "Services",
+      "tracking": "Tracking",
+      "about": "About"
+    },
+    "productDetail": {
+      "actions": {
+        "totalPrice": "Total Price",
+        "call": "Call",
+        "message": "Message"
+      }
+    }
+  },
+  "productDetail": {
+    "title": "Product Details",
+    "price": "Price",
+    "location": "Location",
+    "condition": "Condition",
+    "availability": "Availability",
+    "availableFrom": "Available from",
+    "sale": "Sale",
+    "rent": "Rent",
+    "lease": "Lease",
+    "breadcrumb": "Home",
+    "gallery": {
+      "mainImage": "Main Image",
+      "thumbnails": "Thumbnails",
+      "viewAll": "View All"
+    },
+    "seller": {
+      "title": "Seller Information",
+      "company": "Company",
+      "contact": "Contact",
+      "rating": "Rating",
+      "verified": "Verified",
+      "reviews": "Reviews",
+      "contactOptions": "Contact Options",
+      "message": "Message",
+      "call": "Call",
+      "email": "Email",
+      "memberSince": "Member Since",
+      "responseTime": "Response Time",
+      "within24Hours": "Within 24 Hours",
+      "verification": "Verification"
+    },
+    "specifications": {
+      "title": "Specifications",
+      "containerNumber": "Container Number",
+      "size": "Size",
+      "type": "Type",
+      "containerType": "Container Type",
+      "containerSize": "Container Size",
+      "condition": "Condition",
+      "location": "Location",
+      "price": "Price",
+      "currency": "Currency",
+       "excellent": "Excellent",
+       "unknown": "Unknown",
+       "sale": "Sale",
+       "rent": "Rent",
+      "listingType": "Listing Type",
+      "availableUntil": "Available Until",
+      "dimensions": "Dimensions",
+      "length": "Length",
+      "width": "Width",
+      "height": "Height",
+      "weight": "Weight",
+      "features": "Features",
+      "certifications": "Certifications"
+    },
+    "description": {
+      "title": "Description",
+      "features": "Features",
+      "condition": "Condition",
+      "importantInformation": "Important Information",
+      "inspectionRecommended": "Inspection Recommended",
+      "deliveryArrangement": "Delivery Arrangement",
+      "conditionWarranty": "Condition Warranty",
+      "tags": "Tags"
+    },
+    "actions": {
+      "title": "Actions",
+      "contact": "Contact",
+      "inquiry": "Send Inquiry",
+      "favorite": "Favorite",
+      "share": "Share",
+      "totalPrice": "Total Price",
+      "availability": "Availability",
+      "from": "from",
+      "until": "until",
+      "contactSeller": "Contact Seller",
+      "callNow": "Call Now",
+      "requestQuote": "Request Quote",
+      "additionalServices": "Additional Services",
+      "delivery": "Delivery",
+      "available": "Available",
+      "insurance": "Insurance",
+      "optional": "Optional",
+      "secureTransaction": "Secure Transaction",
+       "protectedByPlatform": "Protected by Platform",
+       "unknown": "Unknown"
+     },
+     "contact": "Contact"
+   },
+  "hero": {
+    "title": "Find Your Perfect Container Solution",
+    "subtitle": "Connect with trusted logistics partners for seamless container trading and transportation",
+    "searchPlaceholder": "Search containers, routes, or services...",
+    "searchButton": "Search Now",
+    "categories": {
+      "containers": "Containers",
+      "transportation": "Transportation",
+      "warehousing": "Warehousing",
+      "customs": "Customs"
+    }
+  },
+  "deals": {
+    "title": "Flash Deals & Promotions",
+    "viewAll": "View All Deals",
+    "discount": "OFF",
+    "limited": "Limited Time"
+  },
+  "categories": {
+    "title": "Popular Categories",
+    "viewAll": "View All Categories"
+  },
+  "featured": {
+    "title": "Featured Listings",
+    "viewAll": "View All Listings",
+    "from": "From",
+    "to": "To",
+    "available": "Available",
+    "contact": "Contact Now"
+  },
+  "featuredListings": {
+    "badge": "Featured Containers",
+    "title": "Premium Container Listings",
+    "subtitle": "Discover high-quality containers from verified depots across Southeast Asia",
+    "contactDepot": "Contact Depot",
+    "viewDetails": "View Details",
+    "browseAll": "Browse All Containers",
+    "negotiable": "Negotiable",
+    "perContainer": "per container",
+    "availability": {
+      "available": "Available",
+      "limitedStock": "Limited Stock",
+      "unavailable": "Unavailable"
+    },
+    "badges": {
+      "featured": "Featured",
+      "flashDeal": "Flash Deal",
+      "premium": "Premium",
+      "popular": "Popular",
+      "reefer": "Reefer",
+      "specialized": "Specialized"
+    },
+    "conditions": {
+      "premium": "Premium",
+      "excellent": "Excellent",
+      "good": "Good",
+      "fair": "Fair"
+    },
+    "features": {
+      "windWaterTight": "Wind & Water Tight",
+      "cscCertified": "CSC Certified",
+      "readyForExport": "Ready for Export",
+      "extraHeight": "Extra Height 9'6\"",
+      "recentSurvey": "Recent Survey",
+      "temperatureControl": "Temperature Control",
+      "gensetIncluded": "Genset Included",
+      "ptiTested": "PTI Tested"
+    }
+  },
+  "trust": {
+    "title": "Why Choose i-ContainerHub?",
+    "subtitle": "Your trusted partner in global container logistics",
+    "verified": "Verified Partners",
+    "support": "24/7 Support",
+    "transactions": "Secure Transactions",
+    "experience": "Years Experience",
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Join thousands of satisfied customers",
+      "button": "Start Trading Now"
+    }
+  },
+  "footer": {
+    "company": {
+      "name": "i-ContainerHub",
+      "description": "Your trusted partner for global container logistics and trading solutions."
+    },
+    "links": {
+      "services": "Services",
+      "about": "About Us",
+      "contact": "Contact",
+      "help": "Help Center",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy"
+    },
+    "newsletter": {
+      "title": "Stay Updated",
+      "placeholder": "Enter your email",
+      "button": "Subscribe"
+    },
+    "contact": {
+      "title": "Contact Info",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@icontainerhub.com",
+      "address": "123 Logistics Ave, Trade City, TC 12345"
+    },
+    "social": {
+      "title": "Follow Us"
+    },
+    "trust": {
+      "title": "Trust & Security"
+    },
+    "copyright": "© 2024 i-ContainerHub. All rights reserved."
+  }
+}

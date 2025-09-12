@@ -1,0 +1,577 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "update": "Update",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "next": "Next",
+    "previous": "Previous",
+    "page": "Page",
+    "of": "of",
+    "showing": "Showing",
+    "results": "results",
+    "noResults": "No results found",
+    "selectAll": "Select All",
+    "clearAll": "Clear All",
+    "contact": "Contact",
+    "about": "About",
+    "services": "Services",
+    "home": "Home",
+    "language": "Language",
+    "view": "View",
+    "back": "Back",
+    "usd": "USD",
+    "vnd": "VND"
+  },
+  "navigation": {
+    "home": "Home",
+    "listings": "Listings",
+    "transactions": "Transactions",
+    "profile": "Profile",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "header": {
+    "navigation": {
+      "marketplace": "Marketplace",
+      "services": "Services",
+      "tracking": "Tracking",
+      "about": "About",
+      "hot": "Hot"
+    },
+    "search": {
+      "placeholder": "Search containers, services...",
+      "button": "Search"
+    },
+    "language": {
+      "current": "EN",
+      "switch": "Language: English"
+    },
+    "notifications": {
+      "count": "notifications"
+    },
+    "user": {
+      "profile": "Profile",
+      "settings": "Settings",
+      "logout": "Logout"
+    }
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "fullName": "Full Name",
+    "companyName": "Company Name",
+    "phone": "Phone Number",
+    "userType": "User Type",
+    "buyer": "Buyer",
+    "seller": "Seller",
+    "both": "Both",
+    "forgotPassword": "Forgot Password?",
+    "resetPassword": "Reset Password",
+    "loginSuccess": "Login successful",
+    "registerSuccess": "Registration successful",
+    "logoutSuccess": "Logout successful",
+    "invalidCredentials": "Invalid email or password",
+    "emailRequired": "Email is required",
+    "passwordRequired": "Password is required",
+    "passwordMismatch": "Passwords do not match"
+  },
+  "listings": {
+    "title": "Container Listings",
+    "createListing": "Create Listing",
+    "editListing": "Edit Listing",
+    "containerNumber": "Container Number",
+    "containerType": "Container Type",
+    "size": "Size",
+    "condition": "Condition",
+    "location": "Location",
+    "price": "Price",
+    "currency": "Currency",
+    "description": "Description",
+    "images": "Images",
+    "status": "Status",
+    "active": "Active",
+    "sold": "Sold",
+    "reserved": "Reserved",
+    "inactive": "Inactive",
+    "new": "New",
+    "cargoWorthy": "Cargo Worthy",
+    "windWaterTight": "Wind & Water Tight",
+    "asIs": "As Is",
+    "20ft": "20 ft",
+    "40ft": "40 ft",
+    "45ft": "45 ft"
+  },
+  "transactions": {
+    "title": "Transactions",
+    "amount": "Amount",
+    "status": "Status",
+    "pending": "Pending",
+    "escrowFunded": "Escrow Funded",
+    "completed": "Completed",
+    "cancelled": "Cancelled",
+    "disputed": "Disputed",
+    "buyer": "Buyer",
+    "seller": "Seller",
+    "createdAt": "Created At",
+    "updatedAt": "Updated At"
+  },
+  "profile": {
+    "title": "Profile",
+    "personalInfo": "Personal Information",
+    "businessInfo": "Business Information",
+    "kycStatus": "KYC Status",
+    "kycPending": "Pending Verification",
+    "kycApproved": "Verified",
+    "kycRejected": "Rejected",
+    "kycRequiresDocuments": "Documents Required",
+    "uploadDocuments": "Upload Documents",
+    "updateProfile": "Update Profile"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "networkError": "Network error. Please check your connection.",
+    "unauthorized": "You are not authorized to perform this action.",
+    "forbidden": "Access denied.",
+    "notFound": "The requested resource was not found.",
+    "validationError": "Please check your input and try again.",
+    "serverError": "Server error. Please try again later."
+  },
+  "hero": {
+    "badge": "Trusted by 10,000+ logistics professionals",
+    "title": "Find Your Perfect Container Solution",
+    "subtitle": "Connect with verified suppliers, track shipments in real-time, and streamline your logistics operations with Vietnam's leading container marketplace.",
+    "searchPlaceholder": "Search containers, routes, services...",
+    "searchButton": "Search",
+    "allCategories": "All Categories",
+    "categories": {
+      "all": "All Categories",
+      "container": "Container",
+      "containers": "Containers",
+      "transportation": "Transportation",
+      "shipping": "Shipping",
+      "logistics": "Logistics",
+      "warehousing": "Warehousing",
+      "customs": "Customs",
+      "insurance": "Insurance",
+      "financing": "Financing"
+    },
+    "popularSearches": "Popular searches",
+    "trending": {
+      "containers20ft": "20ft containers",
+      "hcmcToSingapore": "Ho Chi Minh to Singapore",
+      "refrigerated": "Refrigerated containers",
+      "portServices": "Port services",
+      "tracking": "Container tracking"
+    },
+    "quickActions": {
+      "postListing": "Post Listing",
+      "findContainer": "Find Container",
+      "findServices": "Find Services",
+      "trackShipment": "Track Shipment"
+    }
+   },
+   "trustBuilding": {
+     "trustedPlatform": "Trusted Platform",
+     "title": "Why Choose i-ContainerHub?",
+     "subtitle": "Join thousands of businesses who trust us with their logistics needs",
+     "trustIndicators": {
+       "activeUsers": {
+         "title": "50,000+ Active Users",
+         "description": "Trusted by logistics professionals across Southeast Asia"
+       },
+  "productDetail": {
+    "breadcrumb": {
+      "home": "Home",
+      "listings": "Listings",
+      "details": "Details"
+    },
+    "gallery": {
+      "mainImage": "Main Image",
+      "thumbnails": "Thumbnails",
+      "viewAll": "View All Photos"
+    },
+    "seller": {
+      "title": "Seller Information",
+      "verified": "Verified Seller",
+      "rating": "Rating",
+      "reviews": "Reviews",
+      "memberSince": "Member since",
+      "responseTime": "Response time",
+      "contactSeller": "Contact Seller",
+      "contactOptions": "Contact Options",
+      "message": "Message",
+      "call": "Call",
+      "email": "Email",
+      "within24Hours": "Within 24 hours",
+      "verification": "Verification"
+    },
+    "specifications": {
+      "title": "Container Specifications",
+      "containerType": "Container Type",
+      "containerSize": "Container Size",
+      "containerNumber": "Container Number",
+      "condition": "Condition",
+      "listingType": "Listing Type",
+      "location": "Location",
+      "dimensions": "Dimensions",
+      "length": "Length",
+      "width": "Width",
+      "height": "Height",
+      "weight": "Weight",
+      "features": "Features",
+      "availableFrom": "Available From",
+      "availableUntil": "Available Until",
+      "certifications": "Certifications"
+    },
+    "description": {
+      "title": "Description",
+      "readMore": "Read More",
+      "readLess": "Read Less",
+      "showMore": "Show More",
+      "showLess": "Show Less",
+      "importantInformation": "Important Information",
+      "inspectionRecommended": "Professional inspection recommended before purchase",
+      "deliveryArrangement": "Delivery arrangements to be discussed with seller",
+      "conditionWarranty": "Condition warranty as per seller's terms",
+      "tags": "Tags"
+    },
+    "actions": {
+      "contactSeller": "Contact Seller",
+      "callNow": "Call Now",
+      "insurance": "Insurance",
+      "optional": "Optional",
+      "secureTransaction": "Secure Transaction",
+      "protectedByPlatform": "Protected by Platform",
+      "perDay": "per day",
+      "totalPrice": "Total Price",
+      "calculateTotal": "Calculate Total",
+      "rentalDuration": "Rental Duration",
+      "days": "days",
+      "totalCost": "Total Cost",
+      "availability": "Availability",
+      "from": "From",
+      "until": "Until",
+      "requestQuote": "Request Quote",
+      "additionalServices": "Additional Services",
+      "delivery": "Delivery",
+      "available": "Available",
+      "call": "Call",
+      "message": "Message"
+    },
+    "pricing": {
+      "dailyRate": "Daily Rate",
+      "totalPrice": "Total Price",
+      "duration": "Duration",
+      "days": "days"
+    },
+    "availableFrom": "Available from",
+    "for_sale": "For Sale",
+    "for_rent": "For Rent"
+  },
+  "marketplace": {
+    "title": "Container Marketplace",
+    "subtitle": "Find the perfect container for your needs",
+    "description": "Browse thousands of containers from verified suppliers",
+    "searchAndFilters": "Search & Filters",
+    "searchPlaceholder": "Search by location, type, size...",
+    "search": "Search",
+    "clearFilters": "Clear Filters",
+    "loadMore": "Load More",
+    "verified": "Verified",
+    "available": "Available",
+    "contact": "Contact",
+    "viewDetails": "View Details",
+    "perContainer": "per container",
+    "perMonth": "per month",
+    "breadcrumb": {
+      "home": "Home",
+      "marketplace": "Marketplace"
+    },
+    "filters": {
+      "type": "Type",
+      "size": "Size",
+      "condition": "Condition",
+      "sortBy": "Sort by",
+      "types": {
+        "dry": "Dry Container",
+        "reefer": "Reefer",
+        "openTop": "Open Top",
+        "flatRack": "Flat Rack",
+        "tank": "Tank"
+      },
+      "conditions": {
+        "new": "New",
+        "excellent": "Excellent",
+        "good": "Good",
+        "fair": "Fair"
+      },
+      "sort": {
+        "featured": "Featured",
+        "newest": "Newest",
+        "priceAsc": "Price: Low to High",
+        "priceDesc": "Price: High to Low"
+      }
+    },
+    "badges": {
+      "featured": "Featured",
+      "sale": "For Sale",
+      "rent": "For Rent"
+    },
+    "noResults": {
+      "title": "No containers found",
+      "description": "Try adjusting your search criteria or filters",
+      "clearFilters": "Clear all filters"
+    }
+  }
+     },
+       "verifiedProviders": {
+         "title": "Verified Providers",
+         "description": "All service providers undergo strict verification process"
+       },
+       "regionalCoverage": {
+         "title": "Regional Coverage",
+         "description": "Connecting 12+ countries across Southeast Asia"
+       },
+       "industryRecognition": {
+         "title": "Industry Recognition",
+         "description": "Winner of Best Logistics Platform 2024"
+       }
+     },
+     "statistics": {
+       "uptimeGuarantee": "Uptime Guarantee",
+       "avgResponseTime": "Avg Response Time",
+       "customerRating": "Customer Rating",
+       "yoyGrowth": "YoY Growth"
+     },
+     "testimonials": {
+       "title": "What Our Customers Say",
+       "subtitle": "Real feedback from logistics professionals"
+     },
+     "cta": {
+       "title": "Ready to Transform Your Logistics?",
+       "subtitle": "Join thousands of businesses already using i-ContainerHub to streamline their supply chain operations",
+       "getStartedFree": "Get Started Free",
+       "scheduleDemo": "Schedule Demo",
+       "liveChat": "Live Chat 24/7",
+       "support": "24/7 Support: +65 8888 9999",
+       "email": "sales@icontainerhub.com"
+     },
+  "deals": {
+    "title": "Flash Deals & Promotions",
+    "viewAll": "View All Deals",
+    "discount": "OFF",
+    "limited": "Limited Time"
+  },
+  "categories": {
+    "title": "Popular Categories",
+    "viewAll": "View All Categories"
+  },
+  "featured": {
+    "title": "Featured Listings",
+    "viewAll": "View All Listings",
+    "from": "From",
+    "to": "To",
+    "available": "Available",
+    "contact": "Contact Now"
+  },
+  "trust": {
+    "title": "Why Choose i-ContainerHub?",
+    "subtitle": "Your trusted partner in global container logistics",
+    "verified": "Verified Partners",
+    "support": "24/7 Support",
+    "transactions": "Secure Transactions",
+    "experience": "Years Experience",
+    "cta": {
+      "title": "Ready to Get Started?",
+      "subtitle": "Join thousands of satisfied customers",
+      "button": "Start Trading Now"
+    }
+  },
+  "footer": {
+    "company": {
+      "name": "i-ContainerHub",
+      "description": "Your trusted partner for global container logistics and trading solutions."
+    },
+    "links": {
+      "services": "Services",
+      "about": "About Us",
+      "contact": "Contact",
+      "help": "Help Center",
+      "terms": "Terms of Service",
+      "privacy": "Privacy Policy"
+    },
+    "newsletter": {
+      "title": "Stay Updated",
+      "placeholder": "Enter your email",
+      "button": "Subscribe"
+    },
+    "contact": {
+      "title": "Contact Info",
+      "phone": "+1 (555) 123-4567",
+      "email": "info@icontainerhub.com",
+      "address": "123 Logistics Ave, Trade City, TC 12345"
+    },
+    "social": {
+      "title": "Follow Us"
+    },
+    "trust": {
+      "title": "Trust & Security"
+    },
+    "copyright": "© 2024 i-ContainerHub. All rights reserved."
+  },
+  "flashDeals": {
+    "title": "Flash Deals & Promotions",
+    "subtitle": "Don't miss out on these exclusive time-limited offers for logistics services",
+    "limitedTime": "Limited Time",
+    "flashDeals": "Flash Deals",
+    "endingSoon": "Ending Soon",
+    "timeLeft": "left",
+    "claimDeal": "Claim Deal",
+    "ongoingPromotions": "Ongoing Promotions",
+    "copyCode": "Copy Code",
+    "validUntil": "Valid until",
+    "viewAllDeals": "View All Deals & Promotions",
+    "deals": {
+      "expressShipping": {
+        "title": "Express Container Shipping",
+        "description": "Fast track shipping from Singapore to Ho Chi Minh City"
+      },
+      "bulkStorage": {
+        "title": "Bulk Storage Deal",
+        "description": "Premium warehouse storage for 6+ months commitment"
+      },
+      "crossBorderTransport": {
+        "title": "Cross-Border Transport",
+        "description": "Vietnam to Thailand land transport with customs clearance"
+      }
+    },
+    "promotions": {
+      "newCustomer": {
+        "title": "New Customer Bonus",
+        "description": "Get 15% off your first 3 bookings"
+      },
+      "volumeDiscount": {
+        "title": "Volume Discount",
+        "description": "Book 10+ containers and save up to 30%"
+      }
+    }
+  },
+  "popularCategories": {
+    "title": "Popular Categories",
+    "subtitle": "Explore the most in-demand logistics services",
+    "activeListings": "active listings",
+    "avgPrice": "Avg. Price",
+    "viewCategory": "View Category",
+    "viewAllCategories": "View All Categories",
+    "browse": "Browse",
+    "popularRoutes": "Popular Routes",
+    "mostPopular": "Most Popular",
+    "stats": {
+      "totalListings": "Total Listings",
+      "avgResponseTime": "Avg Response Time",
+      "activeCategories": "Active Categories"
+    },
+    "categories": {
+      "containerShipping": {
+        "name": "Container Shipping",
+        "description": "Full container load (FCL) and less than container load (LCL) services"
+      },
+      "landTransport": {
+        "name": "Land Transport",
+        "description": "Cross-border trucking and domestic freight transportation"
+      },
+      "airFreight": {
+        "name": "Air Freight",
+        "description": "Fast and reliable air cargo transportation services"
+      },
+      "warehousing": {
+        "name": "Warehousing & Storage",
+        "description": "Professional storage and warehouse management solutions"
+      },
+      "warehouseStorage": {
+        "name": "Warehouse Storage",
+        "description": "Secure storage solutions for your goods"
+      },
+      "seaFreight": {
+        "name": "Sea Freight",
+        "description": "Cost-effective ocean freight transportation services"
+      },
+      "customsClearance": {
+        "name": "Customs Clearance",
+        "description": "Customs clearance and documentation services"
+      }
+    }
+  },
+  "featuredListings": {
+    "badge": "Featured Containers",
+    "title": "Premium Container Listings",
+    "subtitle": "Discover high-quality containers from verified depots across Southeast Asia",
+    "contactDepot": "Contact Depot",
+    "viewDetails": "View Details",
+    "browseAll": "Browse All Containers",
+    "negotiable": "Negotiable",
+    "perContainer": "per container",
+    "availability": {
+      "available": "Available",
+      "limitedstock": "Limited Stock",
+      "unavailable": "Unavailable",
+      "outOfStock": "Out of Stock",
+      "preOrder": "Pre-order"
+    },
+    "badges": {
+      "featured": "Featured",
+      "flashDeal": "Flash Deal",
+      "premium": "Premium",
+      "verified": "Verified",
+      "popular": "Popular",
+      "newArrival": "New Arrival",
+      "bestSeller": "Best Seller",
+      "reefer": "Reefer",
+      "specialized": "Specialized"
+    },
+    "conditions": {
+      "new": "New",
+      "likenew": "Like New",
+      "good": "Good",
+      "fair": "Fair",
+      "poor": "Poor",
+      "premium": "Premium",
+      "excellent": "Excellent"
+    },
+    "features": {
+       "waterproof": "Waterproof",
+       "insulated": "Insulated",
+       "refrigerated": "Refrigerated",
+       "ventilated": "Ventilated",
+       "reinforced": "Reinforced",
+       "stackable": "Stackable",
+       "lockable": "Lockable",
+       "customsize": "Custom Size",
+       "windWaterTight": "Wind & Water Tight",
+       "cscCertified": "CSC Certified",
+       "readyForExport": "Ready for Export",
+       "extraHeight": "Extra Height",
+       "recentSurvey": "Recent Survey",
+       "temperatureControl": "Temperature Control",
+       "gensetIncluded": "Genset Included",
+       "ptiTested": "PTI Tested"
+     }
+  }
+}

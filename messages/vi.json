@@ -1,0 +1,494 @@
+{
+  "common": {
+    "search": "Tìm kiếm",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "contact": "Liên hệ",
+    "about": "Giới thiệu",
+    "services": "Dịch vụ",
+    "home": "Trang chủ",
+    "language": "Ngôn ngữ",
+    "loading": "Đang tải...",
+    "error": "Lỗi",
+    "success": "Thành công",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "save": "Lưu",
+    "edit": "Chỉnh sửa",
+    "delete": "Xóa",
+    "view": "Xem",
+    "back": "Quay lại",
+    "next": "Tiếp theo",
+    "previous": "Trước đó",
+    "navigation": {
+      "home": "Trang chủ",
+      "listings": "Danh sách",
+      "marketplace": "Thị trường",
+      "services": "Dịch vụ",
+      "tracking": "Theo dõi",
+      "about": "Giới thiệu"
+    },
+    "productDetail": {
+      "actions": {
+        "totalPrice": "Tổng giá",
+        "call": "Gọi điện",
+        "message": "Tin nhắn"
+      }
+    }
+  },
+  "productDetail": {
+    "title": "Chi tiết sản phẩm",
+    "price": "Giá",
+    "location": "Vị trí",
+    "condition": "Tình trạng",
+    "availability": "Tình trạng có sẵn",
+    "availableFrom": "Có sẵn từ",
+    "sale": "Bán",
+    "rent": "Cho thuê",
+    "lease": "Thuê dài hạn",
+    "breadcrumb": "Trang chủ",
+    "gallery": {
+      "mainImage": "Ảnh chính",
+      "thumbnails": "Ảnh thu nhỏ",
+      "viewAll": "Xem tất cả"
+    },
+    "seller": {
+      "title": "Thông tin người bán",
+      "company": "Công ty",
+      "contact": "Liên hệ",
+      "rating": "Đánh giá",
+      "verified": "Đã xác minh",
+      "reviews": "Đánh giá",
+      "contactOptions": "Tùy chọn liên hệ",
+      "message": "Tin nhắn",
+      "call": "Gọi điện",
+      "email": "Email",
+      "memberSince": "Thành viên từ",
+      "responseTime": "Thời gian phản hồi",
+      "within24Hours": "Trong vòng 24 giờ",
+      "verification": "Xác minh"
+    },
+    "specifications": {
+      "title": "Thông số kỹ thuật",
+      "containerNumber": "Số container",
+      "size": "Kích thước",
+      "type": "Loại",
+      "containerType": "Loại container",
+      "containerSize": "Kích thước container",
+      "condition": "Tình trạng",
+      "location": "Vị trí",
+      "price": "Giá",
+      "currency": "Tiền tệ",
+       "excellent": "Xuất sắc",
+       "unknown": "Không xác định",
+       "sale": "Bán",
+       "rent": "Cho thuê",
+      "listingType": "Loại tin đăng",
+      "availableFrom": "Có sẵn từ",
+      "availableUntil": "Có sẵn đến",
+      "dimensions": "Kích thước",
+      "length": "Chiều dài",
+      "width": "Chiều rộng",
+      "height": "Chiều cao",
+      "weight": "Trọng lượng",
+      "features": "Tính năng",
+      "certifications": "Chứng nhận"
+    },
+    "description": {
+      "title": "Mô tả",
+      "features": "Tính năng",
+      "condition": "Tình trạng",
+      "importantInformation": "Thông tin quan trọng",
+      "inspectionRecommended": "Khuyến nghị kiểm tra",
+      "deliveryArrangement": "Sắp xếp giao hàng",
+      "conditionWarranty": "Bảo hành tình trạng",
+      "tags": "Thẻ"
+    },
+    "actions": {
+      "title": "Hành động",
+      "contact": "Liên hệ",
+      "inquiry": "Gửi yêu cầu",
+      "favorite": "Yêu thích",
+      "share": "Chia sẻ",
+      "totalPrice": "Tổng giá",
+      "availability": "Tình trạng có sẵn",
+      "from": "từ",
+      "until": "đến",
+      "contactSeller": "Liên hệ người bán",
+      "callNow": "Gọi ngay",
+      "requestQuote": "Yêu cầu báo giá",
+      "additionalServices": "Dịch vụ bổ sung",
+      "delivery": "Giao hàng",
+      "available": "Có sẵn",
+      "insurance": "Bảo hiểm",
+      "optional": "Tùy chọn",
+      "secureTransaction": "Giao dịch an toàn",
+      "protectedByPlatform": "Được bảo vệ bởi nền tảng",
+      "unknown": "Không xác định"
+    },
+    "contact": "Liên hệ"
+  },
+  "header": {
+    "search": {
+      "placeholder": "Tìm container, tuyến đường hoặc dịch vụ..."
+    },
+    "language": {
+      "current": "Tiếng Việt"
+    },
+    "navigation": {
+      "marketplace": "Thị trường",
+      "services": "Dịch vụ",
+      "tracking": "Theo dõi",
+      "about": "Giới thiệu",
+      "hot": "Hot"
+    }
+  },
+  "hero": {
+    "title": "Tìm Giải Pháp Container Hoàn Hảo",
+    "subtitle": "Kết nối với các đối tác logistics đáng tin cậy để giao dịch và vận chuyển container liền mạch",
+    "searchPlaceholder": "Tìm container, tuyến đường hoặc dịch vụ...",
+    "searchButton": "Tìm Ngay",
+    "badge": "Nền tảng #1 Đông Nam Á",
+    "allCategories": "Tất cả danh mục",
+    "popularSearches": "Tìm kiếm phổ biến",
+    "categories": {
+      "containers": "Container",
+      "transportation": "Vận chuyển",
+      "warehousing": "Kho bãi",
+      "customs": "Hải quan",
+      "transport": "Vận tải",
+      "shipping": "Vận chuyển biển",
+      "logistics": "Logistics"
+    },
+    "trending": {
+      "containers20ft": "Container 20ft",
+      "hcmcToSingapore": "TP.HCM - Singapore",
+      "refrigerated": "Container lạnh",
+      "portServices": "Dịch vụ cảng",
+      "tracking": "Theo dõi hàng hóa"
+    }
+  },
+  "deals": {
+    "title": "Ưu Đãi & Khuyến Mãi",
+    "viewAll": "Xem Tất Cả Ưu Đãi",
+    "discount": "GIẢM",
+    "limited": "Có Hạn"
+  },
+  "flashDeals": {
+    "title": "Ưu Đãi Chớp Nhoáng",
+    "subtitle": "Những ưu đãi có thời hạn với giá tốt nhất",
+    "validUntil": "Có hiệu lực đến",
+    "copyCode": "Sao chép mã",
+    "viewAllDeals": "Xem tất cả ưu đãi",
+    "timeLeft": "Thời gian còn lại",
+    "discount": "Giảm giá",
+    "getCode": "Lấy mã",
+    "claimDeal": "Nhận ưu đãi",
+    "ongoingPromotions": "Khuyến mãi đang diễn ra",
+    "limitedTime": "Thời gian có hạn",
+    "flashDeals": "Flash Deals",
+    "endingSoon": "Sắp kết thúc",
+    "promotions": {
+        "volumeDiscount": {
+          "title": "Giảm giá theo số lượng",
+          "description": "Giảm giá khi đặt nhiều container"
+        },
+        "newCustomer": {
+          "title": "Ưu đãi khách hàng mới",
+          "description": "Giảm 15% cho đơn hàng đầu tiên"
+        }
+      },
+      "deals": {
+         "crossBorderTransport": {
+           "title": "Vận chuyển xuyên biên giới",
+           "description": "Dịch vụ vận chuyển container quốc tế"
+         },
+         "expressShipping": {
+           "title": "Vận chuyển nhanh",
+           "description": "Dịch vụ vận chuyển container nhanh chóng"
+         },
+         "bulkStorage": {
+           "title": "Kho bãi số lượng lớn",
+           "description": "Dịch vụ lưu trữ container với số lượng lớn"
+         }
+       }
+  },
+  "categories": {
+    "title": "Danh Mục Phổ Biến",
+    "viewAll": "Xem Tất Cả Danh Mục"
+  },
+  "featured": {
+    "title": "Tin Đăng Nổi Bật",
+    "viewAll": "Xem Tất Cả Tin Đăng",
+    "from": "Từ",
+    "to": "Đến",
+    "available": "Có sẵn",
+    "contact": "Liên Hệ Ngay"
+  },
+  "featuredListings": {
+    "badge": "Container Nổi Bật",
+    "title": "Danh Sách Container Cao Cấp",
+    "subtitle": "Khám phá các container chất lượng cao từ các depot đã xác thực trên khắp Đông Nam Á",
+    "contactDepot": "Liên Hệ Depot",
+    "viewDetails": "Xem Chi Tiết",
+    "browseAll": "Duyệt Tất Cả Container",
+    "negotiable": "Có thể thương lượng",
+    "perContainer": "mỗi container",
+    "availability": {
+      "available": "Có sẵn",
+      "limitedStock": "Số lượng có hạn",
+      "unavailable": "Không có sẵn"
+    },
+    "badges": {
+      "featured": "Nổi bật",
+      "flashDeal": "Giảm giá sốc",
+      "premium": "Cao cấp",
+      "popular": "Phổ biến",
+      "reefer": "Lạnh",
+      "specialized": "Chuyên dụng"
+    },
+    "conditions": {
+      "premium": "Cao cấp",
+      "excellent": "Xuất sắc",
+      "good": "Tốt",
+      "fair": "Khá"
+    },
+    "features": {
+      "windWaterTight": "Kín gió và nước",
+      "cscCertified": "Chứng nhận CSC",
+      "readyForExport": "Sẵn sàng xuất khẩu",
+      "extraHeight": "Chiều cao tăng cường 9'6\"",
+      "recentSurvey": "Khảo sát gần đây",
+      "temperatureControl": "Kiểm soát nhiệt độ",
+      "gensetIncluded": "Bao gồm máy phát điện",
+      "ptiTested": "Đã kiểm tra PTI"
+    }
+  },
+  "trust": {
+    "title": "Tại Sao Chọn i-ContainerHub?",
+    "subtitle": "Đối tác đáng tin cậy trong logistics container toàn cầu",
+    "verified": "Đối Tác Xác Thực",
+    "support": "Hỗ Trợ 24/7",
+    "transactions": "Giao Dịch Bảo Mật",
+    "experience": "Năm Kinh Nghiệm",
+    "cta": {
+      "title": "Sẵn Sàng Bắt Đầu?",
+      "subtitle": "Tham gia cùng hàng nghìn khách hàng hài lòng",
+      "button": "Bắt Đầu Giao Dịch",
+      "getStarted": "Bắt đầu ngay",
+      "scheduleDemo": "Đặt lịch Demo",
+      "support": "Hỗ trợ 24/7",
+      "email": "Email hỗ trợ"
+    }
+  },
+  "footer": {
+    "company": {
+      "name": "i-ContainerHub",
+      "description": "Đối tác đáng tin cậy cho các giải pháp logistics và giao dịch container toàn cầu.",
+      "title": "Công ty",
+      "about": "Về chúng tôi",
+      "careers": "Tuyển dụng",
+      "press": "Báo chí",
+      "partners": "Đối tác",
+      "investors": "Nhà đầu tư",
+      "contact": "Liên hệ"
+    },
+    "services": {
+      "sea": "Vận tải biển",
+      "ocean": "Vận tải biển",
+      "air": "Vận tải hàng không",
+      "land": "Vận tải đường bộ",
+      "warehouse": "Kho bãi"
+    },
+    "links": {
+      "services": "Dịch vụ",
+      "about": "Giới thiệu",
+      "contact": "Liên hệ",
+      "help": "Trung tâm Hỗ trợ",
+      "terms": "Điều khoản Dịch vụ",
+      "privacy": "Chính sách Bảo mật",
+      "cookies": "Chính sách Cookie",
+      "security": "Bảo mật"
+    },
+    "newsletter": {
+      "title": "Cập Nhật Tin Tức",
+      "description": "Nhận thông tin mới nhất về thị trường container và logistics",
+      "placeholder": "Nhập email của bạn",
+      "button": "Đăng ký",
+      "privacy": "Chúng tôi tôn trọng quyền riêng tư của bạn. Hủy đăng ký bất cứ lúc nào."
+    },
+    "contact": {
+      "title": "Thông Tin Liên Hệ",
+      "phone": "+84 (28) 1234-5678",
+      "email": "info@icontainerhub.com",
+      "address": "123 Đường Logistics, Thành phố Thương mại, TP 12345",
+      "support": "Hỗ trợ 24/7",
+      "hours": {
+        "title": "Giờ làm việc",
+        "weekdays": "Thứ 2 - Thứ 6: 8:00 - 18:00",
+        "saturday": "Thứ 7: 9:00 - 17:00",
+        "weekend": "Thứ 7: 9:00 - 17:00",
+        "timezone": "GMT+7"
+      },
+      "address": {
+        "line1": "123 Đường Logistics",
+        "line2": "Thành phố Thương mại, TP 12345"
+      }
+    },
+    "social": {
+      "title": "Theo Dõi Chúng Tôi"
+    },
+    "trust": {
+      "title": "Tin Cậy & Bảo Mật",
+      "iso": "Chứng nhận ISO 9001",
+      "award": "Giải thưởng Xuất sắc",
+      "coverage": "Phủ sóng Toàn cầu"
+    },
+    "sections": {
+      "company": {
+        "title": "Công ty",
+        "about": "Về chúng tôi",
+        "careers": "Tuyển dụng",
+        "press": "Báo chí",
+        "partners": "Đối tác",
+        "investors": "Nhà đầu tư",
+        "contact": "Liên hệ"
+      },
+      "resources": {
+        "title": "Tài nguyên",
+        "helpCenter": "Trung tâm Hỗ trợ",
+        "documentation": "Tài liệu",
+        "apiReference": "API Reference",
+        "blog": "Blog",
+        "caseStudies": "Case Studies",
+        "webinars": "Webinars"
+      },
+      "solutions": {
+        "title": "Giải pháp",
+        "forShippers": "Cho Shippers",
+        "forProviders": "Cho Providers",
+        "forForwarders": "Cho Forwarders",
+        "enterprise": "Doanh nghiệp",
+        "api": "API",
+        "whiteLabel": "White Label"
+      },
+      "services": {
+        "title": "Dịch vụ",
+        "shipping": "Vận chuyển",
+        "containerShipping": "Vận chuyển Container",
+        "freightForwarding": "Chuyển tiếp Hàng hóa",
+        "customsClearance": "Thông quan Hải quan",
+        "warehousing": "Kho bãi",
+        "lastMile": "Last Mile",
+        "crossBorder": "Xuyên biên giới"
+      }
+    },
+    "copyright": "© 2024 i-ContainerHub. Tất cả quyền được bảo lưu."
+  },
+  "trustBuilding": {
+    "title": "Xây dựng Niềm tin",
+    "subtitle": "Đối tác đáng tin cậy của bạn",
+    "description": "Chúng tôi cam kết mang đến dịch vụ tốt nhất",
+    "button": "Bắt đầu ngay",
+    "cta": {
+      "title": "Sẵn sàng bắt đầu?",
+      "subtitle": "Tham gia cùng hàng nghìn doanh nghiệp đã tin tưởng chúng tôi",
+      "getStarted": "Bắt đầu ngay",
+      "getStartedFree": "Bắt đầu miễn phí",
+      "scheduleDemo": "Đặt lịch Demo",
+      "support": "Hỗ trợ 24/7",
+      "email": "support@icontainerhub.com"
+    },
+    "statistics": {
+      "totalShipments": "Tổng lô hàng",
+      "satisfiedCustomers": "Khách hàng hài lòng",
+      "globalPartners": "Đối tác toàn cầu",
+      "yoyGrowth": "Tăng trưởng hàng năm",
+      "uptimeGuarantee": "Đảm bảo hoạt động",
+      "avgResponseTime": "Thời gian phản hồi trung bình",
+      "customerRating": "Đánh giá khách hàng"
+    },
+    "testimonials": {
+      "title": "Khách hàng nói gì về chúng tôi",
+      "subtitle": "Hàng nghìn doanh nghiệp tin tưởng sử dụng dịch vụ của chúng tôi"
+    },
+    "trustedPlatform": "Nền tảng đáng tin cậy",
+    "trustIndicators": {
+      "certifications": {
+        "title": "Chứng nhận quốc tế",
+        "description": "Được chứng nhận bởi các tổ chức uy tín toàn cầu"
+      },
+      "partnerships": {
+        "title": "Đối tác chiến lược",
+        "description": "Hợp tác với các hãng tàu và cảng hàng đầu thế giới"
+      },
+      "industryRecognition": {
+        "title": "Công nhận ngành",
+        "description": "Được ghi nhận bởi các hiệp hội logistics quốc tế"
+      },
+      "regionalCoverage": {
+        "title": "Phủ sóng khu vực",
+        "description": "Mạng lưới dịch vụ rộng khắp các khu vực trọng điểm"
+      },
+      "verifiedProviders": {
+          "title": "Nhà cung cấp đã xác minh",
+          "description": "Tất cả đối tác đều được kiểm tra và xác minh uy tín"
+        },
+        "activeUsers": {
+          "title": "Người dùng hoạt động",
+          "description": "Cộng đồng người dùng tích cực và đáng tin cậy"
+        }
+    }
+  },
+  "popularCategories": {
+    "mostPopular": "Phổ biến nhất",
+    "title": "Danh mục phổ biến",
+    "subtitle": "Khám phá các danh mục container được tìm kiếm nhiều nhất",
+    "browse": "Duyệt",
+    "viewAllCategories": "Xem tất cả danh mục",
+    "activeListings": "Tin đăng hoạt động",
+    "avgPrice": "Giá trung bình",
+    "popularRoutes": "Tuyến đường phổ biến",
+    "stats": {
+      "activeCategories": "Danh mục hoạt động",
+      "totalListings": "Tổng tin đăng",
+      "avgResponseTime": "Thời gian phản hồi TB"
+    },
+    "categories": {
+      "containerShipping": {
+        "name": "Vận chuyển Container",
+        "description": "Dịch vụ vận chuyển container đường biển và đường bộ"
+      },
+      "landTransport": {
+        "name": "Vận tải đường bộ",
+        "description": "Dịch vụ vận chuyển container bằng xe tải"
+      },
+      "warehouseStorage": {
+        "name": "Kho bãi",
+        "description": "Dịch vụ lưu trữ và bảo quản container"
+      },
+      "airFreight": {
+        "name": "Vận tải hàng không",
+        "description": "Dịch vụ vận chuyển hàng hóa bằng đường hàng không"
+      },
+      "seaFreight": {
+        "name": "Vận tải đường biển",
+        "description": "Dịch vụ vận chuyển container đường biển"
+      },
+      "customsClearance": {
+        "name": "Thông quan hải quan",
+        "description": "Dịch vụ làm thủ tục thông quan hàng hóa"
+      }
+    }
+  },
+  "listing": {
+    "title": "Chi tiết sản phẩm",
+    "specifications": "Thông số kỹ thuật",
+    "description": "Mô tả",
+    "seller": "Người bán",
+    "contact": "Liên hệ",
+    "price": "Giá",
+    "location": "Vị trí",
+    "availability": "Tình trạng"
+  }
+}
